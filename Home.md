@@ -12,6 +12,6 @@
 1. [Description of Controllers](/CIDARLAB/Neptune/wiki/Description-of-Controllers)
 1. [Description of Algorithms](/CIDARLAB/Neptune/wiki/Description-of-Algorithms)
 1. [Neptune API Tutorials](/CIDARLAB/Neptune/wiki/Controllers-API-Tutorials)
-
+1. [Fluigi Pipeline](/CIDARLAB/Neptune/wiki/Fluigi-Pipeline)
 
 
