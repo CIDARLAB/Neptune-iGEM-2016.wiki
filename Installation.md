@@ -5,14 +5,16 @@
 1. Download and install Arduino Software on your System: [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software) (For the control features)
 
 # Installing Neptune from the Package Manager
-Coming Soon...
+
+1. Open the command line and run `npm install -g Neptune`
+1. You should be able to start Neptune by typing `start-Neptune` in the command line.
 
 # Installing Neptune from Source
 
 1. Clone the repository or download the zip and extract into your machine.
 1. Open the command line and change the working directory to where you cloned Neptune on your machine.
-1. Once inside the Neptune directory run `$ npm install`. This will make the Nodejs package manager install all the dependencies onto your machine for Neptune to work.
-1. Once all the dependencies are installed, run `$ npm link`. This will install a symbolic link that will allow you run the program using the command `start-Neptune` on your command line.
+1. Once inside the Neptune directory and run `npm install`. This will make the Nodejs package manager install all the dependencies onto your machine for Neptune to work.
+1. Once all the dependencies are installed, run `npm link`. This will install a symbolic link that will allow you run the program using the command `start-Neptune` on your command line.
 
 # Starting Neptune
 
