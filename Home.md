@@ -13,3 +13,5 @@
 1. [Description of Algorithms](/CIDARLAB/Neptune/wiki/Description-of-Algorithms)
 1. [Neptune API Tutorials](/CIDARLAB/Neptune/wiki/Controllers-API-Tutorials)
 1. [Fluigi Pipeline](/CIDARLAB/Neptune/wiki/Fluigi-Pipeline)
+1. [Designing Microfluidics](/CIDARLAB/Neptune/wiki/Designing-Microfluidics)
+1. [Fabrication Fundamentals](/CIDARLAB/Neptune/wiki/Fabrication-Fundamentals)
