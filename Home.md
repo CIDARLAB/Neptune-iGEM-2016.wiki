@@ -1,4 +1,4 @@
-![Neptune Logo](/CIDARLAB/Fluigi/wiki/img/Logo.png)
+![Neptune Logo](/CIDARLAB/Neptune/wiki/img/Logo.png)
 
 # Contents
 
@@ -13,5 +13,3 @@
 1. [Description of Algorithms](/CIDARLAB/Neptune/wiki/Description-of-Algorithms)
 1. [Neptune API Tutorials](/CIDARLAB/Neptune/wiki/Controllers-API-Tutorials)
 1. [Fluigi Pipeline](/CIDARLAB/Neptune/wiki/Fluigi-Pipeline)
-
-
