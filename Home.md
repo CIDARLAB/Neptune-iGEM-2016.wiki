@@ -5,7 +5,7 @@
 1. [Installation](/CIDARLAB/Neptune/wiki/Installation)
 1. [Usage](/CIDARLAB/Neptune/wiki/Usage)
 1. [Dependencies](/CIDARLAB/Neptune/wiki/Dependencies)
-1. [Default LFR Parameters](/CIDARLAB/Neptune/wiki/Default-LFR-Parameter) (Coming Soon)
+1. [Default Neptune Parameters](/CIDARLAB/Neptune/wiki/Default-Neptune-Parameter) (Coming Soon)
 1. [Contributing](/CIDARLAB/Neptune/wiki/Contributing) (Coming Soon)
 1. [Benchmarks](/CIDARLAB/Neptune/wiki/Benchmarks) (Coming Soon)
 1. [Issues](/CIDARLAB/Neptune/wiki/Issues) (Coming Soon)
