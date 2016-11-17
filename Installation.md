@@ -7,7 +7,9 @@
 # Installing Neptune from the Package Manager
 
 1. Open the command line and run `npm install -g Neptune`
-1. You should be able to start Neptune by typing `start-neptune` in the command line. You will need administrator privileges for this to work ( `sudo start-neptune` in a unix like system ).
+1. You should be able to start Neptune by typing `start-neptune` in the command line. 
+
+**Note:** You will need administrator privileges for this to work ( `sudo start-neptune` in a unix like system ).
 
 # Installing Neptune from Source
 
@@ -20,5 +22,7 @@
 
 1. In the command line run `start-Neptune` to start the Neptune nodejs server.
 1. Alternatively you can change your directory to where Neptune is located and run `npm start`.
-1. You can then open the browser at [http://localhost:3000](http://localhost:3000). We recommend using Chrome or Chromium for full feature support.
+1. You can then open the browser at [http://localhost:3000](http://localhost:3000). 
+
+**Note:** We recommend using Chrome or Chromium for full feature support.
 
