@@ -7,7 +7,7 @@
 # Installing Neptune from the Package Manager
 
 1. Open the command line and run `npm install -g Neptune`
-1. You should be able to start Neptune by typing `start-Neptune` in the command line.
+1. You should be able to start Neptune by typing `start-neptune` in the command line. You will need administrator privileges for this to work ( `sudo start-neptune` in a unix like system ).
 
 # Installing Neptune from Source
 
