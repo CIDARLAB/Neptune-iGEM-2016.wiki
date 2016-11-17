@@ -19,6 +19,6 @@
 # Starting Neptune
 
 1. In the command line run `start-Neptune` to start the Neptune nodejs server.
-1. Alternatively you can change your directory to where Neptune is located and run `npm start`
-1. You can then open the browser at [http://localhost:3000](http://localhost:3000)
+1. Alternatively you can change your directory to where Neptune is located and run `npm start`.
+1. You can then open the browser at [http://localhost:3000](http://localhost:3000). We recommend using Chrome or Chromium for full feature support.
 
