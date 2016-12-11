@@ -9,7 +9,9 @@ MINT is a flavor of (MHDL) Microfluidic Hardware Description Language that can b
 
 Neptune uses the software library called uShroomMapper to translate your LFR Designs into MINT. Though LFR is aimed at more novice users (by abstracting some of the details) beginners can also easily use MINT to make design. Please check out the [MINT wiki](https://github.com/CIDARLAB/mint) for examples and tutorials on how to describe microfluidic devices with MINT. 
 
+# Designing Microfluidics using 3DuF
 
+3DuF is our interactive Microfluidic Designer. Check it out at [3DuF](http://cidarlab.github.io/3DuF/)
 
 
 
