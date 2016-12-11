@@ -1,6 +1,6 @@
 # Materials
 
-[Typical Lab Inventory](/CIDARLAB/Neptune/wiki/Inventory)
+[Inventory](/CIDARLAB/Neptune/wiki/Inventory)
 
 # Methods (Coming Soon)
 
