@@ -3,7 +3,7 @@
 # Contents
 
 1. [Installation](/CIDARLAB/Neptune/wiki/Installation)
-1. [Designing Microfluidics](/CIDARLAB/Neptune/wiki/Usage)
+1. [Designing Microfluidics](/CIDARLAB/Neptune/wiki/Designing-Microfluidics)
 1. [Dependencies](/CIDARLAB/Neptune/wiki/Dependencies)
 1. [Default Neptune Parameters](/CIDARLAB/Neptune/wiki/Default-Neptune-Parameter) (Coming Soon)
 1. [Contributing](/CIDARLAB/Neptune/wiki/Contributing) (Coming Soon)
