@@ -1,6 +1,7 @@
 # Materials
 
-[Inventory](/CIDARLAB/Neptune/wiki/Inventory)
+1. [Inventory](/CIDARLAB/Neptune/wiki/Inventory)
+1. [Stock](/CIDARLAB/Neptune/wiki/Stock)
 
 # Methods (Coming Soon)
 
