@@ -34,3 +34,11 @@
 |--------------------------------------------------------------------|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 3-56 Tap                                                           |             | [Amazon](https://www.amazon.com/Kodiak-Cutting-Tools-KCT200088-Threading/dp/B007BTRS80/ref=sr_1_2?ie=UTF8&qid=1475867457&sr=8-2&keywords=3-56+tap)                 |
 | XActo Knife Set                                                    |             | [Amazon](https://www.amazon.com/Xacto-X5282-Basic-Knife-Set/dp/B00004Z2UB/ref=sr_1_2?s=office-products&ie=UTF8&qid=1483900716&sr=1-2&keywords=xacto+knife+set)     |
+
+## Miscellaneous 
+
+| Part                    | Description                          | Link                                                                                                                                                           |
+|-------------------------|--------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Sterile 70% Isopropanol | Used during the milling as a coolant | [Amazon](https://www.amazon.com/Sterile-Isopropanol-STRL-ALCOHOL-SPRAY/dp/B001LZPH60/ref=sr_1_7_a_it?ie=UTF8&qid=1470092573&sr=8-7&keywords=isopropanol+%2570) |
+|                         |                                      |                                                                                                                                                                |
+|                         |                                      |                                                                                                                                                                |
