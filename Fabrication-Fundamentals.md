@@ -13,6 +13,3 @@ TBA (Add description of the Microfluidic assembly and how the PDMS is sandwiched
 1. [Preparing PDMS](/CIDARLAB/Neptune/wiki/Preparing-PDMS)
 1. [Assembling the Chip](/CIDARLAB/Neptune/wiki/Assembling-the-Chip) (Coming Soon)
 
-# Support
-
-Please check out subreddit [/r/fluigi/](https://www.reddit.com/r/fluigi/) and start a new thread with your questions.
