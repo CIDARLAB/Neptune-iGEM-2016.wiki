@@ -15,3 +15,15 @@ Insert table with different thicknesses
 # Polystyrene
 
 Insert table with different thicknesses
+
+# PMMA 
+
+Insert table with different thicknesses
+
+# ABS 
+
+Insert table with different thicknesses
+
+# Ultem
+
+Insert table with different thicknesses
