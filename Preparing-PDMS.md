@@ -12,17 +12,28 @@ Because of the Grover Valves used in the milled Microfluidic Chips we need to in
 | Vacuum Pump       |       | [TBA]()                                                                                                                                                                               |
 | PDMS              |       | [Amazon](https://www.amazon.com/Sylgard-Solar-Encapsulation-Making-Panels/dp/B004IJENBG/ref=sr_1_1?ie=UTF8&qid=1470072259&sr=8-1&keywords=PDMS)                                       |
 
-# Preparation
+# PDMS Creation Instructions
 
-## Step 1 - Baking the PDMS
+## Step 1 - Preparing Ingredients
 
-TBA
+Use scale to measure out 4 grams of Sylgard 184 Silicone Elastomer Curing Agent
+Use scale to measure out 28 grams of Sylgard 184 Silicone Elastomer Base
+(any 1:7 combination of curing agent to base should work, but 4 and 28 are the amounts we use)
 
-## Step 2 - Pressing/Cutting the PDMS
 
-TBA
+## Step 2 - Mixing Ingredients
 
-## Step 3 - Removing Air Bubbles
+Mix together both ingredients with mixing instrument of your choosing (we use a plastic fork) for 10 minutes, popping large air bubbles as they appear
+(we mix the two inside the weigh boat used to measure the mass of ingredients)
 
-TBA
+## Step 3 - Desiccator
+
+Place container with mixed ingredients (we keep them in the weigh boat) and place in a vacuum chamber. We use a desiccator with plastic base and glass cover attached to a pump. Turn on vacuum pump and leave ingredients under vacuum pressure for 10 minutes.
+
+Suddenly, cut vacuum pressure to desiccator. Air bubbles should escape from PDMS mixture.
+(Our desiccator has a valve which opens the chamber to outside air - we open this to perform this instruction)
+
+Repeat 10 minute desiccation until no air bubbles escape PDMS - this usually amounts to two-three runs of desiccation.
+
+## Step 4 - TBA
 
