@@ -26,7 +26,7 @@ _foutput_ : Flow outputs of the design. These correspond to ports where fluids f
 
 _fchannel [flow channels];_
 
-_flow channels_ : These define the connections between each flow layer microfluidic component. channels can be named however the user desires, with commas delimiting each. No spaces in names.
+_flow channels_ : These define the connections between each flow layer microfluidic component. channels can be named however the user desires, with commas delimiting each. No spaces in names. Semicolon after the end of the line.
 
 ## 3-5: Assigning channels as relations between previous flows:
 
@@ -39,3 +39,7 @@ _[input channel]_ : A channel that serves as an input to the microfluidic relati
 _[relation symbol]_ : A symbol which corresponds to a microfluidic component defined in the provided User Constraints File (UCF)
 
 _[optional additional input channels]_ : Additional inputs can be placed into the relation, as long as the microfluidic component the symbol describes allows it. This restriction on number of inputs to a relation based on the microfluidic component in question will soon be lifted with an update to the LFR translator.
+
+## 6: End Module
+
+_endmodule_ : Final line which terminates all LFR files.
