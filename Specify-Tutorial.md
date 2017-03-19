@@ -43,3 +43,7 @@ _[optional additional input channels]_ : Additional inputs can be placed into th
 ## 6: End Module
 
 _endmodule_ : Final line which terminates all LFR files.
+
+# User Constraints File (UCF) Tutorial
+
+The UCF is a library of microfluidic components which LFR symbols represent. A default UCF is provided with Neptune. Advanced users can edit their UCF from the default values (tutorial coming soon)
