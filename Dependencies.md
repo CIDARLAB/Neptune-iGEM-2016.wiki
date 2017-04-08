@@ -12,7 +12,7 @@ Neptune is built as a express web server to allow for different usage scenarios.
 
 ## uShroomMapper
 
-Coming Soon...
+Download the latest version of the [uShroomMapper](https://github.com/CIDARLAB/MuShroomMapper/releases) binary.
 
 ## Fluigi
 
