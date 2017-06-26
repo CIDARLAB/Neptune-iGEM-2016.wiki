@@ -20,6 +20,14 @@ These resources are a must read before you proceed to the milling stages.
 | HDPE            |                                                                 | [Other Machine co](https://othermachine.co/support/materials/hdpe/)          |
 | Polycarbonate   | Our preferred choice of material                                | [Other Machine co](https://othermachine.co/support/materials/polycarbonate/) |
 
+# Tool Specs
+| Endmill | Diameter | Feed Rate  | Plunge Rate | Spindle Speed | Stepover | Pass Depth |
+|---------|----------|------------|-------------|---------------|----------|------------|
+| 1/8"    | 3.17 mm  | 360 mm/min | 46 mm/min   | 12000 rpm     | 15%      | 0.25 mm    |
+| 1/16"   | 1.58 mm  | 360 mm/min | 46 mm/min   | 12000 rpm     | 15%      | 0.25 mm    |
+| 1/32"   | 0.79 mm  | 600 mm/min | 40 mm/min   | 12000 rpm     | 15%      | 0.25 mm    |
+| 1/64"   | 0.39 mm  | 600 mm/min | 46 mm/min   | 12000 rpm     | 15%      | 0.25 mm    |
+| 1/100"  | 0.25 mm   | 300 mm/min | 16 mm/min   | 14000 rpm     | 15%      | 0.05 mm    |
 # Tutorial
 
 ## Step 1
